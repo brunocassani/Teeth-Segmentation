@@ -1,0 +1,4 @@
+venv
+.DS_Store
+evaluation_results.csv
+
